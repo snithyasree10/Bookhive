@@ -1,0 +1,355 @@
+[
+    {
+        "id": 1,
+        "title": "React Basics",
+        "author": "John Smith",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/8091016-L.jpg",
+        "available": true
+    },
+    {
+        "id": 2,
+        "title": "JavaScript Guide",
+        "author": "David Lee",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/10523338-L.jpg",
+        "available": true
+    },
+    {
+        "id": 3,
+        "title": "History of India",
+        "author": "R.K Sharma",
+        "category": "History",
+        "image": "https://covers.openlibrary.org/b/id/8236011-L.jpg",
+        "available": false
+    },
+    {
+        "id": 4,
+        "title": "HTML & CSS Design",
+        "author": "Mark Thomas",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/8369251-L.jpg",
+        "available": true
+    },
+    {
+        "id": 5,
+        "title": "World War II",
+        "author": "Robert Brown",
+        "category": "History",
+        "image": "https://covers.openlibrary.org/b/id/8231990-L.jpg",
+        "available": true
+    },
+    {
+        "id": 6,
+        "title": "Python Programming",
+        "author": "Lisa Ray",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/8108691-L.jpg",
+        "available": true
+    },
+    {
+        "id": 7,
+        "title": "Ancient Civilizations",
+        "author": "Kevin Martin",
+        "category": "History",
+        "image": "https://covers.openlibrary.org/b/id/8231856-L.jpg",
+        "available": false
+    },
+    {
+        "id": 8,
+        "title": "Node.js Essentials",
+        "author": "Daniel White",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/10521270-L.jpg",
+        "available": true
+    },
+    {
+        "id": 9,
+        "title": "Modern India",
+        "author": "Sunil Gupta",
+        "category": "History",
+        "image": "https://covers.openlibrary.org/b/id/8235080-L.jpg",
+        "available": true
+    },
+    {
+        "id": 10,
+        "title": "Learning React",
+        "author": "Alex Johnson",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/8099256-L.jpg",
+        "available": true
+    },
+    {
+        "id": 11,
+        "title": "The Mughal Empire",
+        "author": "Anita Verma",
+        "category": "History",
+        "image": "https://covers.openlibrary.org/b/id/8244151-L.jpg",
+        "available": false
+    },
+    {
+        "id": 12,
+        "title": "Advanced JavaScript",
+        "author": "Chris Adams",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/10523345-L.jpg",
+        "available": true
+    },
+    {
+        "id": 13,
+        "title": "Database Systems",
+        "author": "Peter Clark",
+        "category": "Programming",
+        "image": "https://covers.openlibrary.org/b/id/8234145-L.jpg",
+        "available": true
+    },
+    {
+        "id": 14,
+        "title": "World Geography",
+        "author": "Susan Hill",
+        "category": "Education",
+        "image": "https://covers.openlibrary.org/b/id/8234080-L.jpg",
+        "available": true
+    },
+    {
+        "id": 15,
+        "title": "Artificial Intelligence",
+        "author": "David Miller",
+        "category": "Technology",
+        "image": "https://covers.openlibrary.org/b/id/8235120-L.jpg",
+        "available": true
+    },
+    {
+        "id": 16,
+        "title": "Machine Learning Basics",
+        "author": "Sophia Turner",
+        "category": "Technology",
+        "image": "https://covers.openlibrary.org/b/id/8235021-L.jpg",
+        "available": false
+    },
+    {
+        "id": 17,
+        "title": "Cyber Security",
+        "author": "James Wilson",
+        "category": "Technology",
+        "image": "https://covers.openlibrary.org/b/id/8236123-L.jpg",
+        "available": true
+    },
+    {
+        "id": 18,
+        "title": "Digital Marketing",
+        "author": "Laura Scott",
+        "category": "Business",
+        "image": "https://covers.openlibrary.org/b/id/8236521-L.jpg",
+        "available": true
+    },
+    {
+        "id": 19,
+        "title": "Business Management",
+        "author": "Michael Reed",
+        "category": "Business",
+        "image": "https://covers.openlibrary.org/b/id/8236412-L.jpg",
+        "available": false
+    },
+    {
+        "id": 20,
+        "title": "Economics Fundamentals",
+        "author": "Andrew King",
+        "category": "Business",
+        "image": "https://covers.openlibrary.org/b/id/8236011-L.jpg",
+        "available": true
+    },
+    {
+        "id": 21,
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/240726-L.jpg",
+        "available": true
+    },
+    {
+        "id": 22,
+        "title": "Cosmos",
+        "author": "Carl Sagan",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/8167896-L.jpg",
+        "available": true
+    },
+    {
+        "id": 23,
+        "title": "The Selfish Gene",
+        "author": "Richard Dawkins",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/8231996-L.jpg",
+        "available": true
+    },
+    {
+        "id": 24,
+        "title": "The Origin of Species",
+        "author": "Charles Darwin",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/8228691-L.jpg",
+        "available": true
+    },
+    {
+        "id": 25,
+        "title": "Astrophysics for People in a Hurry",
+        "author": "Neil deGrasse Tyson",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/8379783-L.jpg",
+        "available": true
+    },
+    {
+        "id": 26,
+        "title": "The Elegant Universe",
+        "author": "Brian Greene",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/240727-L.jpg",
+        "available": true
+    },
+    {
+        "id": 27,
+        "title": "The Gene",
+        "author": "Siddhartha Mukherjee",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/8235116-L.jpg",
+        "available": true
+    },
+    {
+        "id": 28,
+        "title": "The Grand Design",
+        "author": "Stephen Hawking",
+        "category": "Science",
+        "image": "https://covers.openlibrary.org/b/id/8234147-L.jpg",
+        "available": true
+    },
+    
+        {
+            "id": 21,
+            "title": "A Brief History of Time",
+            "author": "Stephen Hawking",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/240726-L.jpg",
+            "available": true
+        },
+        {
+            "id": 22,
+            "title": "Cosmos",
+            "author": "Carl Sagan",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/8167896-L.jpg",
+            "available": true
+        },
+        {
+            "id": 23,
+            "title": "The Selfish Gene",
+            "author": "Richard Dawkins",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/8231996-L.jpg",
+            "available": true
+        },
+        {
+            "id": 24,
+            "title": "The Origin of Species",
+            "author": "Charles Darwin",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/8228691-L.jpg",
+            "available": true
+        },
+        {
+            "id": 25,
+            "title": "Astrophysics for People in a Hurry",
+            "author": "Neil deGrasse Tyson",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/8379783-L.jpg",
+            "available": true
+        },
+        {
+            "id": 26,
+            "title": "The Elegant Universe",
+            "author": "Brian Greene",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/240727-L.jpg",
+            "available": true
+        },
+        {
+            "id": 27,
+            "title": "The Gene",
+            "author": "Siddhartha Mukherjee",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/8235116-L.jpg",
+            "available": true
+        },
+        {
+            "id": 28,
+            "title": "The Grand Design",
+            "author": "Stephen Hawking",
+            "category": "Science",
+            "image": "https://covers.openlibrary.org/b/id/8234147-L.jpg",
+            "available": true
+        },
+        {
+"id":29,
+"title":"The Alchemist",
+"author":"Paulo Coelho",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8277896-L.jpg",
+"available":true
+},
+{
+"id":30,
+"title":"The Little Prince",
+"author":"Antoine de Saint-Exupéry",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8225261-L.jpg",
+"available":true
+},
+{
+"id":31,
+"title":"Alice in Wonderland",
+"author":"Lewis Carroll",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8228694-L.jpg",
+"available":true
+},
+{
+"id":32,
+"title":"Treasure Island",
+"author":"Robert Louis Stevenson",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8231997-L.jpg",
+"available":true
+},
+{
+"id":33,
+"title":"The Adventures of Tom Sawyer",
+"author":"Mark Twain",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8225631-L.jpg",
+"available":true
+},
+{
+"id":34,
+"title":"The Jungle Book",
+"author":"Rudyard Kipling",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8228693-L.jpg",
+"available":true
+},
+{
+"id":35,
+"title":"Gulliver’s Travels",
+"author":"Jonathan Swift",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8231858-L.jpg",
+"available":true
+},
+{
+"id":36,
+"title":"The Secret Garden",
+"author":"Frances Hodgson Burnett",
+"category":"Story",
+"image":"https://covers.openlibrary.org/b/id/8228692-L.jpg",
+"available":true
+}
+    ]
